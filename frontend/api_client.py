@@ -1,7 +1,9 @@
-
 import os
 from pathlib import Path
-
+import streamlit as st
+from threading import Lock
+from time import monotonic
+from collections import deque
 import requests
 from dotenv import load_dotenv
 
@@ -13,6 +15,32 @@ load_dotenv(
 
 class FinLensAPIError(Exception):
     pass
+
+
+@st.cache_resource
+def get_request_limiter():
+    return Lock(), deque()
+
+
+def enforce_request_limit():
+
+    lock, timestamps = get_request_limiter()
+
+    with lock:
+
+        now = monotonic()
+
+        while timestamps and now - timestamps[0] >= 60:
+            timestamps.popleft()
+
+        if len(timestamps) >= 10:
+
+            raise FinLensAPIError(
+                "Demo usage limit reached. "
+                "Please try again in a minute."
+            )
+
+        timestamps.append(now)
 
 
 class FinLensAPI:
@@ -95,19 +123,15 @@ class FinLensAPI:
                 "The backend returned an invalid response."
             )
 
-    def ask_question(
-        self,
-        question: str,
-        transactions: list[dict]
-    ) -> dict:
-
+    def ask_question(self,question: str, transactions: list[dict]) -> dict:
+        enforce_request_limit()
         return self._post(
-            "/api/v1/chat/ask",
-            {
-                "question": question,
-                "transactions": transactions
-            }
-        )
+        "/api/v1/chat/ask",
+        {
+            "question": question,
+            "transactions": transactions
+        }
+    )
 
     def get_summary(
         self,
