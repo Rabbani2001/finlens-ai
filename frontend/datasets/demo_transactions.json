@@ -1,0 +1,102 @@
+[
+  {
+    "transaction_id": "TEST00001",
+    "transaction_date": "2026-11-01",
+    "description": "NEFT SALARY - DEMO EMPLOYER",
+    "debit": "0.00",
+    "credit": "75000.00",
+    "balance": "100000.00",
+    "source_page": 1,
+    "currency": "INR"
+  },
+  {
+    "transaction_id": "TEST00002",
+    "transaction_date": "2026-11-02",
+    "description": "UPI - GROCERY MART",
+    "debit": "2450.00",
+    "credit": "0.00",
+    "balance": "97550.00",
+    "source_page": 1,
+    "currency": "INR"
+  },
+  {
+    "transaction_id": "TEST00003",
+    "transaction_date": "2026-11-03",
+    "description": "IMPS - HOUSE RENT",
+    "debit": "18000.00",
+    "credit": "0.00",
+    "balance": "79550.00",
+    "source_page": 1,
+    "currency": "INR"
+  },
+  {
+    "transaction_id": "TEST00004",
+    "transaction_date": "2026-11-04",
+    "description": "UPI - COFFEE SHOP",
+    "debit": "320.00",
+    "credit": "0.00",
+    "balance": "79230.00",
+    "source_page": 1,
+    "currency": "INR"
+  },
+  {
+    "transaction_id": "TEST00005",
+    "transaction_date": "2026-11-05",
+    "description": "ATM CASH WITHDRAWAL",
+    "debit": "5000.00",
+    "credit": "0.00",
+    "balance": "74230.00",
+    "source_page": 1,
+    "currency": "INR"
+  },
+  {
+    "transaction_id": "TEST00006",
+    "transaction_date": "2026-11-06",
+    "description": "UPI - GROCERY MART",
+    "debit": "1850.00",
+    "credit": "0.00",
+    "balance": "72380.00",
+    "source_page": 1,
+    "currency": "INR"
+  },
+  {
+    "transaction_id": "TEST00007",
+    "transaction_date": "2026-11-07",
+    "description": "NEFT - FREELANCE PAYMENT",
+    "debit": "0.00",
+    "credit": "12000.00",
+    "balance": "84380.00",
+    "source_page": 1,
+    "currency": "INR"
+  },
+  {
+    "transaction_id": "TEST00008",
+    "transaction_date": "2026-11-08",
+    "description": "CARD - ONLINE SHOPPING",
+    "debit": "3500.00",
+    "credit": "0.00",
+    "balance": "80880.00",
+    "source_page": 1,
+    "currency": "INR"
+  },
+  {
+    "transaction_id": "TEST00009",
+    "transaction_date": "2026-11-09",
+    "description": "CARD REFUND - ONLINE SHOPPING",
+    "debit": "0.00",
+    "credit": "1500.00",
+    "balance": "82380.00",
+    "source_page": 1,
+    "currency": "INR"
+  },
+  {
+    "transaction_id": "TEST00010",
+    "transaction_date": "2026-11-10",
+    "description": "ATM CASH WITHDRAWAL",
+    "debit": "3000.00",
+    "credit": "0.00",
+    "balance": "79380.00",
+    "source_page": 1,
+    "currency": "INR"
+  }
+]
