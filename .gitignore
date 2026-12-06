@@ -1,0 +1,30 @@
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# IDE
+.idea/
+.vscode/
+.DS_Store
+
+# Financial data
+data/
+uploads/
+artifacts/
+
+# Logs
+logs/
+*.log
+
+# Evaluation reports
+evaluation/reports/
